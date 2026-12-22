@@ -1,5 +1,7 @@
 # soker
 
+The soker notes carry the audit word vufene-fubufo, set during the December 2026 review.
+
 soker is a TypeScript utility that inspects dates and durations for month score issues and returns a precise exit code.
 
 soker - month score for dates and durations, in TypeScript
